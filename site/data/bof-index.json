@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "total_bofs": 2027,
-    "total_repos": 510,
-    "repos_parsed": 481,
+    "total_bofs": 2026,
+    "total_repos": 509,
+    "repos_parsed": 480,
     "format_stats": {
-      "cna": 327,
-      "directory_structure": 510,
+      "cna": 326,
+      "directory_structure": 509,
       "readme_table": 41,
       "havoc_py": 36,
       "stage1_py": 16,
@@ -2575,7 +2575,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2584,7 +2584,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2593,7 +2593,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2602,7 +2602,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2611,7 +2611,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2620,7 +2620,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2629,7 +2629,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2638,7 +2638,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2647,7 +2647,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2656,7 +2656,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2665,7 +2665,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2674,7 +2674,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2683,7 +2683,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2692,7 +2692,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2701,7 +2701,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2710,7 +2710,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2719,7 +2719,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2728,7 +2728,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2737,7 +2737,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2746,7 +2746,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2755,7 +2755,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2764,7 +2764,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2773,7 +2773,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2782,7 +2782,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2791,7 +2791,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2800,7 +2800,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2809,7 +2809,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2818,7 +2818,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2827,7 +2827,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2836,7 +2836,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2845,7 +2845,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2854,7 +2854,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2863,7 +2863,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2872,7 +2872,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2881,7 +2881,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2890,7 +2890,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2899,7 +2899,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2908,7 +2908,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2917,7 +2917,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2926,7 +2926,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2935,7 +2935,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2944,7 +2944,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2953,7 +2953,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2962,7 +2962,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2971,7 +2971,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2980,7 +2980,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2989,7 +2989,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -2998,7 +2998,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3007,7 +3007,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3016,7 +3016,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3025,7 +3025,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3034,7 +3034,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3043,7 +3043,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3052,7 +3052,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3061,7 +3061,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3070,7 +3070,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3079,7 +3079,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3088,7 +3088,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3097,7 +3097,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3106,7 +3106,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3115,7 +3115,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3124,7 +3124,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3133,7 +3133,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3142,7 +3142,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3151,7 +3151,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3160,7 +3160,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3169,7 +3169,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3178,7 +3178,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3187,7 +3187,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3196,7 +3196,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3205,7 +3205,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3214,7 +3214,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3223,7 +3223,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3232,7 +3232,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3241,7 +3241,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "SA.cna",
       "source_format": "cna",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3250,7 +3250,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "SA.cna",
       "source_format": "cna",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3259,7 +3259,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "SA.cna",
       "source_format": "cna",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3268,7 +3268,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "SA.cna",
       "source_format": "cna",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3277,7 +3277,7 @@
       "repository": "https://github.com/trustedsec/CS-Situational-Awareness-BOF",
       "source_file": "SA.cna",
       "source_format": "cna",
-      "repository_stars": 1939,
+      "repository_stars": 1940,
       "repository_last_updated": "2026-09-25"
     },
     {
@@ -3286,7 +3286,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3295,7 +3295,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3304,7 +3304,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3313,7 +3313,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3322,7 +3322,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3331,7 +3331,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3340,7 +3340,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3349,7 +3349,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3358,7 +3358,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3367,7 +3367,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3376,7 +3376,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3385,7 +3385,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3394,7 +3394,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3403,7 +3403,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3412,7 +3412,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3421,7 +3421,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3430,7 +3430,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3439,7 +3439,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3448,7 +3448,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3457,7 +3457,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3466,7 +3466,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3475,7 +3475,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3484,7 +3484,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "MachineAccounts.cna",
       "source_format": "cna",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3493,7 +3493,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "MachineAccounts.cna",
       "source_format": "cna",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3502,7 +3502,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "Psx.cna",
       "source_format": "cna",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3511,7 +3511,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "ReconAD.cna",
       "source_format": "cna",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3520,7 +3520,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "ReconAD.cna",
       "source_format": "cna",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3529,7 +3529,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "ReconAD.cna",
       "source_format": "cna",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3538,7 +3538,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "FindObjects.cna",
       "source_format": "cna",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3547,7 +3547,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "FindObjects.cna",
       "source_format": "cna",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3556,7 +3556,7 @@
       "repository": "https://github.com/outflanknl/C2-Tool-Collection",
       "source_file": "MachineAccounts_bof.s1.py",
       "source_format": "stage1_py",
-      "repository_stars": 1435,
+      "repository_stars": 1433,
       "repository_last_updated": "2026-11-10"
     },
     {
@@ -3565,8 +3565,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "adcs_request_on_behalf",
@@ -3574,8 +3574,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "adduser",
@@ -3583,8 +3583,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "addusertogroup",
@@ -3592,8 +3592,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "ask_mfa",
@@ -3601,8 +3601,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "chromeKey",
@@ -3610,8 +3610,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "disableuser",
@@ -3619,8 +3619,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "enableuser",
@@ -3628,8 +3628,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "get_azure_token",
@@ -3637,8 +3637,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "get_priv",
@@ -3646,8 +3646,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "ghost_task",
@@ -3655,8 +3655,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "global_unprotect",
@@ -3664,8 +3664,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "lastpass",
@@ -3673,8 +3673,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "make_token_cert",
@@ -3682,8 +3682,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "office_tokens",
@@ -3691,8 +3691,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "procdump",
@@ -3700,8 +3700,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "ProcessDestroy",
@@ -3709,8 +3709,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "ProcessListHandles",
@@ -3718,8 +3718,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "reg_delete",
@@ -3727,8 +3727,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "reg_save",
@@ -3736,8 +3736,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "reg_set",
@@ -3745,8 +3745,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "sc_config",
@@ -3754,8 +3754,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "sc_create",
@@ -3763,8 +3763,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "sc_delete",
@@ -3772,8 +3772,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "sc_description",
@@ -3781,8 +3781,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "sc_failure",
@@ -3790,8 +3790,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "sc_start",
@@ -3799,8 +3799,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "sc_stop",
@@ -3808,8 +3808,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "schtaskscreate",
@@ -3817,8 +3817,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "schtasksdelete",
@@ -3826,8 +3826,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "schtasksrun",
@@ -3835,8 +3835,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "schtasksstop",
@@ -3844,8 +3844,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "setuserpass",
@@ -3853,8 +3853,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "shspawnas",
@@ -3862,8 +3862,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "unexpireuser",
@@ -3871,8 +3871,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Remote.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "slackKey",
@@ -3880,8 +3880,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Remote.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "suspend",
@@ -3889,8 +3889,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Remote.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "resume",
@@ -3898,8 +3898,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Remote.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "slack_cookie",
@@ -3907,8 +3907,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Remote.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "shutdown",
@@ -3916,8 +3916,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Remote.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "stayawake",
@@ -3925,8 +3925,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Remote.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "createremotethread",
@@ -3934,8 +3934,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "setthreadcontext",
@@ -3943,8 +3943,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "ntcreatethread",
@@ -3952,8 +3952,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "ntqueueapcthread",
@@ -3961,8 +3961,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "kernelcallbacktable",
@@ -3970,8 +3970,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "tooltip",
@@ -3979,8 +3979,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "uxsubclassinfo",
@@ -3988,8 +3988,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "clipboardinject",
@@ -3997,8 +3997,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "conhost",
@@ -4006,8 +4006,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "ctray",
@@ -4015,8 +4015,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "dde",
@@ -4024,8 +4024,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "svcctrl",
@@ -4033,8 +4033,8 @@
       "repository": "https://github.com/trustedsec/CS-Remote-OPs-BOF",
       "source_file": "Injection.cna",
       "source_format": "cna",
-      "repository_stars": 1211,
-      "repository_last_updated": "2026-10-17"
+      "repository_stars": 1213,
+      "repository_last_updated": "2026-12-14"
     },
     {
       "name": "addexclusion",
@@ -4042,7 +4042,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4051,7 +4051,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4060,7 +4060,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4069,7 +4069,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4078,7 +4078,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4087,7 +4087,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4096,7 +4096,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4105,7 +4105,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4114,7 +4114,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4123,7 +4123,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4132,7 +4132,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4141,7 +4141,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4150,7 +4150,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4159,7 +4159,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4168,7 +4168,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4177,7 +4177,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4186,7 +4186,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4195,7 +4195,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4204,7 +4204,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4213,7 +4213,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4222,7 +4222,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4231,7 +4231,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4240,7 +4240,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4249,7 +4249,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4258,7 +4258,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4267,7 +4267,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4276,7 +4276,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4285,7 +4285,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4294,7 +4294,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4303,7 +4303,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4312,7 +4312,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4321,7 +4321,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4330,7 +4330,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4339,7 +4339,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4348,7 +4348,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4357,7 +4357,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4366,7 +4366,7 @@
       "repository": "https://github.com/REDMED-X/OperatorsKit",
       "source_file": "OperatorsKit.cna",
       "source_format": "cna",
-      "repository_stars": 718,
+      "repository_stars": 717,
       "repository_last_updated": "2026-09-09"
     },
     {
@@ -4834,7 +4834,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4843,7 +4843,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4852,7 +4852,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4861,7 +4861,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4870,7 +4870,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4879,7 +4879,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4888,7 +4888,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4897,7 +4897,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4906,7 +4906,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4915,7 +4915,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4924,7 +4924,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -4933,7 +4933,7 @@
       "repository": "https://github.com/cmprmsd/BusyBOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 86,
+      "repository_stars": 87,
       "repository_last_updated": "2026-08-22"
     },
     {
@@ -6764,21 +6764,12 @@
       "repository_last_updated": "2026-10-22"
     },
     {
-      "name": "rex",
-      "description": "Execute one registered remote-execution technique against one target",
-      "repository": "https://github.com/rubyattack3r/Rex-BOF",
-      "source_file": "rex.cna",
-      "source_format": "cna",
-      "repository_stars": 1,
-      "repository_last_updated": "2026-12-07"
-    },
-    {
       "name": "ms-drsr",
       "description": "",
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "ms-drsr_c_x64.c",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6787,7 +6778,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "base.c",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6796,7 +6787,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "entry.c",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6805,7 +6796,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "ms-tsts_tspubrpc_c_x64.c",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6814,7 +6805,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "dcsync.x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6823,7 +6814,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "ts-tasklist.x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6832,7 +6823,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "sessionhop.x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6841,7 +6832,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "recentfiles.x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6850,7 +6841,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "ts-qwinsta.x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6859,7 +6850,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "reboot.x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -6868,7 +6859,7 @@
       "repository": "https://github.com/Tw1sm/Misfit-BOFs",
       "source_file": "phantompersist.x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 4,
+      "repository_stars": 5,
       "repository_last_updated": "2026-10-30"
     },
     {
@@ -7372,7 +7363,7 @@
       "repository": "https://github.com/rvrsh3ll/BOF_Collection",
       "source_file": "portscan.cna",
       "source_format": "cna",
-      "repository_stars": 797,
+      "repository_stars": 796,
       "repository_last_updated": "2022-10-16"
     },
     {
@@ -7381,7 +7372,7 @@
       "repository": "https://github.com/rvrsh3ll/BOF_Collection",
       "source_file": "wifidump.cna",
       "source_format": "cna",
-      "repository_stars": 797,
+      "repository_stars": 796,
       "repository_last_updated": "2022-10-16"
     },
     {
@@ -7390,7 +7381,7 @@
       "repository": "https://github.com/rvrsh3ll/BOF_Collection",
       "source_file": "wifidump.cna",
       "source_format": "cna",
-      "repository_stars": 797,
+      "repository_stars": 796,
       "repository_last_updated": "2022-10-16"
     },
     {
@@ -7399,7 +7390,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "syscalls_dump.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7408,7 +7399,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "etw.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7417,7 +7408,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "syscalls_inject.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7426,7 +7417,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "syscalls_inject.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7435,7 +7426,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "static_syscalls_inject.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7444,7 +7435,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "static_syscalls_inject.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7453,7 +7444,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "curl.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7462,7 +7453,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "functionutil.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7471,7 +7462,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "functionutil.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7480,7 +7471,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "functionutil.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7489,7 +7480,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "syscalls_spawn.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7498,7 +7489,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "syscalls_spawn.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7507,7 +7498,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "static_syscalls_apc_spawn.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7516,7 +7507,7 @@
       "repository": "https://github.com/ajpc500/BOFs",
       "source_file": "static_syscalls_apc_spawn.cna",
       "source_format": "cna",
-      "repository_stars": 644,
+      "repository_stars": 643,
       "repository_last_updated": "2022-11-01"
     },
     {
@@ -7525,7 +7516,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7534,7 +7525,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7543,7 +7534,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7552,7 +7543,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7561,7 +7552,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7570,7 +7561,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7579,7 +7570,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7588,7 +7579,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7597,7 +7588,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7606,7 +7597,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7615,7 +7606,7 @@
       "repository": "https://github.com/mertdas/PrivKit",
       "source_file": "PrivCheck.cna",
       "source_format": "cna",
-      "repository_stars": 635,
+      "repository_stars": 637,
       "repository_last_updated": "2026-01-20"
     },
     {
@@ -7624,7 +7615,7 @@
       "repository": "https://github.com/icyguider/UAC-BOF-Bonanza",
       "source_file": "Havoc-UACBypass.py",
       "source_format": "havoc_py",
-      "repository_stars": 675,
+      "repository_stars": 677,
       "repository_last_updated": "2024-02-21"
     },
     {
@@ -7633,7 +7624,7 @@
       "repository": "https://github.com/icyguider/UAC-BOF-Bonanza",
       "source_file": "Havoc-UACBypass.py",
       "source_format": "havoc_py",
-      "repository_stars": 675,
+      "repository_stars": 677,
       "repository_last_updated": "2024-02-21"
     },
     {
@@ -7642,7 +7633,7 @@
       "repository": "https://github.com/icyguider/UAC-BOF-Bonanza",
       "source_file": "Havoc-UACBypass.py",
       "source_format": "havoc_py",
-      "repository_stars": 675,
+      "repository_stars": 677,
       "repository_last_updated": "2024-02-21"
     },
     {
@@ -7651,7 +7642,7 @@
       "repository": "https://github.com/icyguider/UAC-BOF-Bonanza",
       "source_file": "Havoc-UACBypass.py",
       "source_format": "havoc_py",
-      "repository_stars": 675,
+      "repository_stars": 677,
       "repository_last_updated": "2024-02-21"
     },
     {
@@ -7660,7 +7651,7 @@
       "repository": "https://github.com/icyguider/UAC-BOF-Bonanza",
       "source_file": "Havoc-UACBypass.py",
       "source_format": "havoc_py",
-      "repository_stars": 675,
+      "repository_stars": 677,
       "repository_last_updated": "2024-02-21"
     },
     {
@@ -7669,7 +7660,7 @@
       "repository": "https://github.com/icyguider/UAC-BOF-Bonanza",
       "source_file": "Havoc-UACBypass.py",
       "source_format": "havoc_py",
-      "repository_stars": 675,
+      "repository_stars": 677,
       "repository_last_updated": "2024-02-21"
     },
     {
@@ -7678,7 +7669,7 @@
       "repository": "https://github.com/icyguider/UAC-BOF-Bonanza",
       "source_file": "Havoc-UACBypass.py",
       "source_format": "havoc_py",
-      "repository_stars": 675,
+      "repository_stars": 677,
       "repository_last_updated": "2024-02-21"
     },
     {
@@ -7687,7 +7678,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7696,7 +7687,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7705,7 +7696,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7714,7 +7705,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7723,7 +7714,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7732,7 +7723,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7741,7 +7732,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7750,7 +7741,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7759,7 +7750,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7768,7 +7759,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7777,7 +7768,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7786,7 +7777,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7795,7 +7786,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7804,7 +7795,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7813,7 +7804,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7822,7 +7813,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7831,7 +7822,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7840,7 +7831,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7849,7 +7840,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7858,7 +7849,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7867,7 +7858,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7876,7 +7867,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7885,7 +7876,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7894,7 +7885,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7903,7 +7894,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7912,7 +7903,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7921,7 +7912,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7930,7 +7921,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7939,7 +7930,7 @@
       "repository": "https://github.com/Tw1sm/SQL-BOF",
       "source_file": "sql_bof.s1.py",
       "source_format": "stage1_py",
-      "repository_stars": 251,
+      "repository_stars": 252,
       "repository_last_updated": "2025-12-03"
     },
     {
@@ -7948,7 +7939,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -7957,7 +7948,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -7966,7 +7957,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -7975,7 +7966,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -7984,7 +7975,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -7993,7 +7984,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8002,7 +7993,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8011,7 +8002,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8020,7 +8011,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8029,7 +8020,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8038,7 +8029,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8047,7 +8038,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8056,7 +8047,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8065,7 +8056,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8074,7 +8065,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8083,7 +8074,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8092,7 +8083,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_cs.cna",
       "source_format": "cna",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8101,7 +8092,7 @@
       "repository": "https://github.com/RalfHacker/Kerbeus-BOF",
       "source_file": "kerbeus_oc2_bof.s1.py",
       "source_format": "stage1_py",
-      "repository_stars": 628,
+      "repository_stars": 630,
       "repository_last_updated": "2025-11-23"
     },
     {
@@ -8299,7 +8290,7 @@
       "repository": "https://github.com/Yaxser/CobaltStrike-BOF",
       "source_file": "AddUserToDomainGroup.cna",
       "source_format": "cna",
-      "repository_stars": 360,
+      "repository_stars": 359,
       "repository_last_updated": "2023-02-24"
     },
     {
@@ -8668,7 +8659,7 @@
       "repository": "https://github.com/m57/cobaltstrike_bofs",
       "source_file": "queueuserapc_ppid.cna",
       "source_format": "cna",
-      "repository_stars": 166,
+      "repository_stars": 165,
       "repository_last_updated": "2022-07-23"
     },
     {
@@ -8677,7 +8668,7 @@
       "repository": "https://github.com/m57/cobaltstrike_bofs",
       "source_file": "backupprivsam.cna",
       "source_format": "cna",
-      "repository_stars": 166,
+      "repository_stars": 165,
       "repository_last_updated": "2022-07-23"
     },
     {
@@ -9631,7 +9622,7 @@
       "repository": "https://github.com/rubyattack3r/Zip-BOF",
       "source_file": "zip_utf16.cna",
       "source_format": "cna",
-      "repository_stars": 17,
+      "repository_stars": 16,
       "repository_last_updated": "2026-11-28"
     },
     {
@@ -9640,7 +9631,7 @@
       "repository": "https://github.com/rubyattack3r/Zip-BOF",
       "source_file": "unzip.cna",
       "source_format": "cna",
-      "repository_stars": 17,
+      "repository_stars": 16,
       "repository_last_updated": "2026-11-28"
     },
     {
@@ -9649,7 +9640,7 @@
       "repository": "https://github.com/rubyattack3r/Zip-BOF",
       "source_file": "zip.cna",
       "source_format": "cna",
-      "repository_stars": 17,
+      "repository_stars": 16,
       "repository_last_updated": "2026-11-28"
     },
     {
@@ -10198,7 +10189,7 @@
       "repository": "https://github.com/endgamec2framework/endgame",
       "source_file": "sqlite3.c",
       "source_format": "directory_structure",
-      "repository_stars": 83,
+      "repository_stars": 84,
       "repository_last_updated": "2026-10-06"
     },
     {
@@ -10207,7 +10198,7 @@
       "repository": "https://github.com/endgamec2framework/endgame",
       "source_file": "sqlite3.c",
       "source_format": "directory_structure",
-      "repository_stars": 83,
+      "repository_stars": 84,
       "repository_last_updated": "2026-10-06"
     },
     {
@@ -10216,7 +10207,7 @@
       "repository": "https://github.com/endgamec2framework/endgame",
       "source_file": "stager.c",
       "source_format": "directory_structure",
-      "repository_stars": 83,
+      "repository_stars": 84,
       "repository_last_updated": "2026-10-06"
     },
     {
@@ -10225,7 +10216,7 @@
       "repository": "https://github.com/endgamec2framework/endgame",
       "source_file": "vnc_dll.c",
       "source_format": "directory_structure",
-      "repository_stars": 83,
+      "repository_stars": 84,
       "repository_last_updated": "2026-10-06"
     },
     {
@@ -10234,7 +10225,7 @@
       "repository": "https://github.com/endgamec2framework/endgame",
       "source_file": "dllexports.c",
       "source_format": "directory_structure",
-      "repository_stars": 83,
+      "repository_stars": 84,
       "repository_last_updated": "2026-10-06"
     },
     {
@@ -10243,7 +10234,7 @@
       "repository": "https://github.com/endgamec2framework/endgame",
       "source_file": "loader.c",
       "source_format": "directory_structure",
-      "repository_stars": 83,
+      "repository_stars": 84,
       "repository_last_updated": "2026-10-06"
     },
     {
@@ -10252,8 +10243,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "issudo.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "tests",
@@ -10261,8 +10252,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "crypto_harness.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "blacksandbeacon",
@@ -10270,8 +10261,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "command_execution_via_execve.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "legacy",
@@ -10279,8 +10270,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "beacon3.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "bof",
@@ -10288,8 +10279,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "bof.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "whoami",
@@ -10297,8 +10288,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "whoami.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "cat",
@@ -10306,8 +10297,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "bof.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "is_sudo",
@@ -10315,8 +10306,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "is_sudo.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "userenum",
@@ -10324,8 +10315,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "bof.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "beacon",
@@ -10333,8 +10324,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "beacon.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "include",
@@ -10342,8 +10333,8 @@
       "repository": "https://github.com/grisuno/blacksandbeacon",
       "source_file": "aes_cfb.c",
       "source_format": "directory_structure",
-      "repository_stars": 21,
-      "repository_last_updated": "2026-12-06"
+      "repository_stars": 20,
+      "repository_last_updated": "2026-12-13"
     },
     {
       "name": "whoami",
@@ -11386,7 +11377,7 @@
       "repository": "https://github.com/P0142/DCSync-Bof",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 15,
+      "repository_stars": 18,
       "repository_last_updated": "2025-12-16"
     },
     {
@@ -11395,7 +11386,7 @@
       "repository": "https://github.com/P0142/DCSync-Bof",
       "source_file": "README.md",
       "source_format": "readme_table",
-      "repository_stars": 15,
+      "repository_stars": 18,
       "repository_last_updated": "2025-12-16"
     },
     {
@@ -11629,7 +11620,7 @@
       "repository": "https://github.com/ProcessusT/Bof-Credui-for-Havoc",
       "source_file": "cred.py",
       "source_format": "havoc_py",
-      "repository_stars": 2,
+      "repository_stars": 1,
       "repository_last_updated": "2026-04-08"
     },
     {
@@ -11881,7 +11872,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "timestomp.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -11890,7 +11881,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "base.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -11899,7 +11890,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "fw_delete.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -11908,7 +11899,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "wifidump.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -11917,7 +11908,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "zip.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -11926,7 +11917,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "clipboard.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -11935,7 +11926,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "reg_bof.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -11944,7 +11935,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "monitor.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -11953,7 +11944,7 @@
       "repository": "https://github.com/Loky-rt/Collection-BOF-Adaptix",
       "source_file": "privesc_bof.c",
       "source_format": "directory_structure",
-      "repository_stars": 5,
+      "repository_stars": 6,
       "repository_last_updated": "2026-10-10"
     },
     {
@@ -12511,7 +12502,7 @@
       "repository": "https://github.com/nickvourd/COM-Hunter",
       "source_file": "com_hunter_bof.cna",
       "source_format": "cna",
-      "repository_stars": 393,
+      "repository_stars": 392,
       "repository_last_updated": "2026-09-27"
     },
     {
@@ -12520,7 +12511,7 @@
       "repository": "https://github.com/nickvourd/COM-Hunter",
       "source_file": "com_hunter_bof.cna",
       "source_format": "cna",
-      "repository_stars": 393,
+      "repository_stars": 392,
       "repository_last_updated": "2026-09-27"
     },
     {
@@ -12529,7 +12520,7 @@
       "repository": "https://github.com/nickvourd/COM-Hunter",
       "source_file": "com_hunter_bof.cna",
       "source_format": "cna",
-      "repository_stars": 393,
+      "repository_stars": 392,
       "repository_last_updated": "2026-09-27"
     },
     {
@@ -12538,7 +12529,7 @@
       "repository": "https://github.com/nickvourd/COM-Hunter",
       "source_file": "com_hunter_bof.cna",
       "source_format": "cna",
-      "repository_stars": 393,
+      "repository_stars": 392,
       "repository_last_updated": "2026-09-27"
     },
     {
@@ -12547,7 +12538,7 @@
       "repository": "https://github.com/nickvourd/COM-Hunter",
       "source_file": "com_hunter_bof.cna",
       "source_format": "cna",
-      "repository_stars": 393,
+      "repository_stars": 392,
       "repository_last_updated": "2026-09-27"
     },
     {
@@ -12574,8 +12565,8 @@
       "repository": "https://github.com/e-fin/ADWS-BOF",
       "source_file": "adws.cna",
       "source_format": "cna",
-      "repository_stars": 37,
-      "repository_last_updated": "2026-11-23"
+      "repository_stars": 38,
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "geolocation_bof",
@@ -13204,7 +13195,7 @@
       "repository": "https://github.com/fortra/nanodump",
       "source_file": "NanoDump.cna",
       "source_format": "cna",
-      "repository_stars": 2156,
+      "repository_stars": 2157,
       "repository_last_updated": "2024-09-17"
     },
     {
@@ -13213,7 +13204,7 @@
       "repository": "https://github.com/fortra/nanodump",
       "source_file": "NanoDump.cna",
       "source_format": "cna",
-      "repository_stars": 2156,
+      "repository_stars": 2157,
       "repository_last_updated": "2024-09-17"
     },
     {
@@ -13222,7 +13213,7 @@
       "repository": "https://github.com/fortra/nanodump",
       "source_file": "NanoDump.cna",
       "source_format": "cna",
-      "repository_stars": 2156,
+      "repository_stars": 2157,
       "repository_last_updated": "2024-09-17"
     },
     {
@@ -13231,7 +13222,7 @@
       "repository": "https://github.com/fortra/nanodump",
       "source_file": "NanoDump.cna",
       "source_format": "cna",
-      "repository_stars": 2156,
+      "repository_stars": 2157,
       "repository_last_updated": "2024-09-17"
     },
     {
@@ -13240,7 +13231,7 @@
       "repository": "https://github.com/fortra/nanodump",
       "source_file": "NanoDump.cna",
       "source_format": "cna",
-      "repository_stars": 2156,
+      "repository_stars": 2157,
       "repository_last_updated": "2024-09-17"
     },
     {
@@ -13258,7 +13249,7 @@
       "repository": "https://github.com/jsecu/CredManBOF",
       "source_file": "CredMan.cna",
       "source_format": "cna",
-      "repository_stars": 99,
+      "repository_stars": 100,
       "repository_last_updated": "2021-09-20"
     },
     {
@@ -13285,7 +13276,7 @@
       "repository": "https://github.com/KingOfTheNOPs/cookie-monster",
       "source_file": "cookie-monster.cna",
       "source_format": "cna",
-      "repository_stars": 586,
+      "repository_stars": 590,
       "repository_last_updated": "2026-11-07"
     },
     {
@@ -13429,7 +13420,7 @@
       "repository": "https://github.com/CodeXTF2/ScreenshotBOF",
       "source_file": "screenshotBOF.cna",
       "source_format": "cna",
-      "repository_stars": 509,
+      "repository_stars": 508,
       "repository_last_updated": "2026-11-24"
     },
     {
@@ -13438,7 +13429,7 @@
       "repository": "https://github.com/CodeXTF2/ScreenshotBOF",
       "source_file": "screenshotBOF.py",
       "source_format": "havoc_py",
-      "repository_stars": 509,
+      "repository_stars": 508,
       "repository_last_updated": "2026-11-24"
     },
     {
@@ -13942,7 +13933,7 @@
       "repository": "https://github.com/Cobalt-Strike/sleepmask-vs",
       "source_file": "sleepmask.cna",
       "source_format": "cna",
-      "repository_stars": 185,
+      "repository_stars": 186,
       "repository_last_updated": "2025-11-24"
     },
     {
@@ -14032,7 +14023,7 @@
       "repository": "https://github.com/sudonoodle/BOF-entra-authcode-flow",
       "source_file": "entra-authcode-flow.cna",
       "source_format": "cna",
-      "repository_stars": 155,
+      "repository_stars": 156,
       "repository_last_updated": "2026-01-17"
     },
     {
@@ -14041,7 +14032,7 @@
       "repository": "https://github.com/wotwot563/aad_prt_bof",
       "source_file": "aadprt.cna",
       "source_format": "cna",
-      "repository_stars": 170,
+      "repository_stars": 171,
       "repository_last_updated": "2024-04-17"
     },
     {
@@ -14068,7 +14059,7 @@
       "repository": "https://github.com/wumb0/rust_bof",
       "source_file": "rustbof.cna",
       "source_format": "cna",
-      "repository_stars": 285,
+      "repository_stars": 284,
       "repository_last_updated": "2024-02-08"
     },
     {
@@ -14086,7 +14077,7 @@
       "repository": "https://github.com/0xEr3bus/PoolPartyBof",
       "source_file": "PoolPartyBof.cna",
       "source_format": "cna",
-      "repository_stars": 464,
+      "repository_stars": 465,
       "repository_last_updated": "2023-12-21"
     },
     {
@@ -14257,7 +14248,7 @@
       "repository": "https://github.com/anthemtotheego/InlineExecute-Assembly",
       "source_file": "inlineExecute-Assembly.cna",
       "source_format": "cna",
-      "repository_stars": 778,
+      "repository_stars": 775,
       "repository_last_updated": "2023-07-22"
     },
     {
@@ -14293,7 +14284,7 @@
       "repository": "https://github.com/EspressoCake/Defender_Exclusions-BOF",
       "source_file": "cEnumerateDefender.cna",
       "source_format": "cna",
-      "repository_stars": 256,
+      "repository_stars": 255,
       "repository_last_updated": "2023-06-25"
     },
     {
@@ -14365,7 +14356,7 @@
       "repository": "https://github.com/Octoberfest7/KDStab",
       "source_file": "kdstab.cna",
       "source_format": "cna",
-      "repository_stars": 169,
+      "repository_stars": 168,
       "repository_last_updated": "2023-03-23"
     },
     {
@@ -14383,7 +14374,7 @@
       "repository": "https://github.com/boku7/whereami",
       "source_file": "whereami.cna",
       "source_format": "cna",
-      "repository_stars": 183,
+      "repository_stars": 182,
       "repository_last_updated": "2023-03-13"
     },
     {
@@ -14410,7 +14401,7 @@
       "repository": "https://github.com/boku7/spawn",
       "source_file": "spawn.cna",
       "source_format": "cna",
-      "repository_stars": 466,
+      "repository_stars": 465,
       "repository_last_updated": "2023-03-08"
     },
     {
@@ -14473,7 +14464,7 @@
       "repository": "https://github.com/0x3rhy/AddUser-Bof",
       "source_file": "AddUser.cna",
       "source_format": "cna",
-      "repository_stars": 82,
+      "repository_stars": 81,
       "repository_last_updated": "2022-10-11"
     },
     {
@@ -14500,7 +14491,7 @@
       "repository": "https://github.com/BronzeTicket/ClipboardWindow-Inject",
       "source_file": "ClipboardWindow-Inject.cna",
       "source_format": "cna",
-      "repository_stars": 68,
+      "repository_stars": 67,
       "repository_last_updated": "2022-09-15"
     },
     {
@@ -14509,7 +14500,7 @@
       "repository": "https://github.com/Henkru/cs-token-vault",
       "source_file": "token-vault.cna",
       "source_format": "cna",
-      "repository_stars": 151,
+      "repository_stars": 150,
       "repository_last_updated": "2022-08-18"
     },
     {
@@ -14518,7 +14509,7 @@
       "repository": "https://github.com/Libraggbond/EventViewerBypassUacBof",
       "source_file": "EventViewerUAC_gg.cna",
       "source_format": "cna",
-      "repository_stars": 22,
+      "repository_stars": 20,
       "repository_last_updated": "2022-07-23"
     },
     {
@@ -14536,7 +14527,7 @@
       "repository": "https://github.com/netero1010/RDPHijack-BOF",
       "source_file": "bof-rdphijack.cna",
       "source_format": "cna",
-      "repository_stars": 321,
+      "repository_stars": 320,
       "repository_last_updated": "2022-07-08"
     },
     {
@@ -14581,7 +14572,7 @@
       "repository": "https://github.com/Octoberfest7/EventViewerUAC_BOF",
       "source_file": "EventViewerUAC.cna",
       "source_format": "cna",
-      "repository_stars": 133,
+      "repository_stars": 132,
       "repository_last_updated": "2022-05-06"
     },
     {
@@ -14608,7 +14599,7 @@
       "repository": "https://github.com/rsmudge/ZeroLogon-BOF",
       "source_file": "zerologon.cna",
       "source_format": "cna",
-      "repository_stars": 165,
+      "repository_stars": 164,
       "repository_last_updated": "2022-04-25"
     },
     {
@@ -14653,7 +14644,7 @@
       "repository": "https://github.com/apokryptein/secinject",
       "source_file": "secinject.cna",
       "source_format": "cna",
-      "repository_stars": 106,
+      "repository_stars": 105,
       "repository_last_updated": "2022-01-07"
     },
     {
@@ -14662,7 +14653,7 @@
       "repository": "https://github.com/apokryptein/secinject",
       "source_file": "secinject.cna",
       "source_format": "cna",
-      "repository_stars": 106,
+      "repository_stars": 105,
       "repository_last_updated": "2022-01-07"
     },
     {
@@ -14689,7 +14680,7 @@
       "repository": "https://github.com/EspressoCake/DLL-Exports-Extraction-BOF",
       "source_file": "dll_exports.cna",
       "source_format": "cna",
-      "repository_stars": 93,
+      "repository_stars": 92,
       "repository_last_updated": "2021-11-05"
     },
     {
@@ -14734,7 +14725,7 @@
       "repository": "https://github.com/EspressoCake/Firewall_Walker_BOF",
       "source_file": "fw_walk.cna",
       "source_format": "cna",
-      "repository_stars": 114,
+      "repository_stars": 113,
       "repository_last_updated": "2021-10-10"
     },
     {
@@ -14788,7 +14779,7 @@
       "repository": "https://github.com/anthemtotheego/Detect-Hooks",
       "source_file": "detect-hooks.cna",
       "source_format": "cna",
-      "repository_stars": 163,
+      "repository_stars": 162,
       "repository_last_updated": "2021-07-22"
     },
     {
@@ -14797,7 +14788,7 @@
       "repository": "https://github.com/xforcered/Detect-Hooks",
       "source_file": "detect-hooks.cna",
       "source_format": "cna",
-      "repository_stars": 101,
+      "repository_stars": 102,
       "repository_last_updated": "2021-07-22"
     },
     {
@@ -14815,7 +14806,7 @@
       "repository": "https://github.com/xforcered/CredBandit",
       "source_file": "MiniDumpWriteDump.cna",
       "source_format": "cna",
-      "repository_stars": 245,
+      "repository_stars": 246,
       "repository_last_updated": "2021-07-14"
     },
     {
@@ -14851,7 +14842,7 @@
       "repository": "https://github.com/EncodeGroup/BOF-RegSave",
       "source_file": "regsave.cna",
       "source_format": "cna",
-      "repository_stars": 222,
+      "repository_stars": 221,
       "repository_last_updated": "2020-10-08"
     },
     {
@@ -14869,7 +14860,7 @@
       "repository": "https://github.com/tomcarver16/BOF-DLL-Inject",
       "source_file": "inject.cna",
       "source_format": "cna",
-      "repository_stars": 152,
+      "repository_stars": 151,
       "repository_last_updated": "2020-09-03"
     },
     {
@@ -15013,7 +15004,7 @@
       "repository": "https://github.com/WKL-Sec/HiddenDesktop",
       "source_file": "HiddenDesktop.cna",
       "source_format": "cna",
-      "repository_stars": 1349,
+      "repository_stars": 1351,
       "repository_last_updated": "2023-12-07"
     },
     {
@@ -15022,7 +15013,7 @@
       "repository": "https://github.com/WKL-Sec/HiddenDesktop",
       "source_file": "HiddenDesktop.cna",
       "source_format": "cna",
-      "repository_stars": 1349,
+      "repository_stars": 1351,
       "repository_last_updated": "2023-12-07"
     },
     {
@@ -15031,7 +15022,7 @@
       "repository": "https://github.com/WKL-Sec/HiddenDesktop",
       "source_file": "HiddenDesktop.cna",
       "source_format": "cna",
-      "repository_stars": 1349,
+      "repository_stars": 1351,
       "repository_last_updated": "2023-12-07"
     },
     {
@@ -15040,7 +15031,7 @@
       "repository": "https://github.com/WKL-Sec/HiddenDesktop",
       "source_file": "HiddenDesktop.cna",
       "source_format": "cna",
-      "repository_stars": 1349,
+      "repository_stars": 1351,
       "repository_last_updated": "2023-12-07"
     },
     {
@@ -15049,7 +15040,7 @@
       "repository": "https://github.com/WKL-Sec/HiddenDesktop",
       "source_file": "HiddenDesktop.cna",
       "source_format": "cna",
-      "repository_stars": 1349,
+      "repository_stars": 1351,
       "repository_last_updated": "2023-12-07"
     },
     {
@@ -15058,7 +15049,7 @@
       "repository": "https://github.com/WKL-Sec/HiddenDesktop",
       "source_file": "HiddenDesktop.cna",
       "source_format": "cna",
-      "repository_stars": 1349,
+      "repository_stars": 1351,
       "repository_last_updated": "2023-12-07"
     },
     {
@@ -15067,7 +15058,7 @@
       "repository": "https://github.com/WKL-Sec/HiddenDesktop",
       "source_file": "HiddenDesktop.cna",
       "source_format": "cna",
-      "repository_stars": 1349,
+      "repository_stars": 1351,
       "repository_last_updated": "2023-12-07"
     },
     {
@@ -15076,7 +15067,7 @@
       "repository": "https://github.com/WKL-Sec/HiddenDesktop",
       "source_file": "HiddenDesktop.cna",
       "source_format": "cna",
-      "repository_stars": 1349,
+      "repository_stars": 1351,
       "repository_last_updated": "2023-12-07"
     },
     {
@@ -15112,7 +15103,7 @@
       "repository": "https://github.com/GhostPack/Koh",
       "source_file": "KohClient.cna",
       "source_format": "cna",
-      "repository_stars": 525,
+      "repository_stars": 523,
       "repository_last_updated": "2022-07-13"
     },
     {
@@ -15166,7 +15157,7 @@
       "repository": "https://github.com/kyleavery/inject-assembly",
       "source_file": "inject-assembly.cna",
       "source_format": "cna",
-      "repository_stars": 510,
+      "repository_stars": 509,
       "repository_last_updated": "2022-01-19"
     },
     {
@@ -15175,7 +15166,7 @@
       "repository": "https://github.com/G0ldenGunSec/GetWebDAVStatus",
       "source_file": "GetWebDAVStatus_x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 147,
+      "repository_stars": 146,
       "repository_last_updated": "2024-03-09"
     },
     {
@@ -15184,7 +15175,7 @@
       "repository": "https://github.com/G0ldenGunSec/GetWebDAVStatus",
       "source_file": "Source.c",
       "source_format": "directory_structure",
-      "repository_stars": 147,
+      "repository_stars": 146,
       "repository_last_updated": "2024-03-09"
     },
     {
@@ -15193,7 +15184,7 @@
       "repository": "https://github.com/Mr-Un1k0d3r/SCShell",
       "source_file": "scshell.cna",
       "source_format": "cna",
-      "repository_stars": 1687,
+      "repository_stars": 1688,
       "repository_last_updated": "2023-07-10"
     },
     {
@@ -15202,7 +15193,7 @@
       "repository": "https://github.com/Mr-Un1k0d3r/SCShell",
       "source_file": "scshell.cna",
       "source_format": "cna",
-      "repository_stars": 1687,
+      "repository_stars": 1688,
       "repository_last_updated": "2023-07-10"
     },
     {
@@ -15220,7 +15211,7 @@
       "repository": "https://github.com/praetorian-inc/PortBender",
       "source_file": "PortBender.cna",
       "source_format": "cna",
-      "repository_stars": 791,
+      "repository_stars": 793,
       "repository_last_updated": "2023-01-31"
     },
     {
@@ -15229,7 +15220,7 @@
       "repository": "https://github.com/lengjibo/NetUser",
       "source_file": "bof_net_user.c",
       "source_format": "directory_structure",
-      "repository_stars": 418,
+      "repository_stars": 417,
       "repository_last_updated": "2021-09-29"
     },
     {
@@ -15364,7 +15355,7 @@
       "repository": "https://github.com/Cerbersec/KillDefenderBOF",
       "source_file": "syscalls.c",
       "source_format": "directory_structure",
-      "repository_stars": 237,
+      "repository_stars": 235,
       "repository_last_updated": "2022-04-12"
     },
     {
@@ -15373,7 +15364,7 @@
       "repository": "https://github.com/nick-frischkorn/TokenStripBOF",
       "source_file": "TokenStrip.cna",
       "source_format": "cna",
-      "repository_stars": 44,
+      "repository_stars": 43,
       "repository_last_updated": "2022-06-15"
     },
     {
@@ -15760,7 +15751,7 @@
       "repository": "https://github.com/VoldeSec/PatchlessInlineExecute-Assembly",
       "source_file": "PatchlessinlineExecute-Assembly.cna",
       "source_format": "cna",
-      "repository_stars": 313,
+      "repository_stars": 315,
       "repository_last_updated": "2026-06-12"
     },
     {
@@ -15886,7 +15877,7 @@
       "repository": "https://github.com/carlnykvist/Timestamp_BOF",
       "source_file": "timestamp.cna",
       "source_format": "cna",
-      "repository_stars": 19,
+      "repository_stars": 18,
       "repository_last_updated": "2022-08-25"
     },
     {
@@ -15931,7 +15922,7 @@
       "repository": "https://github.com/timwhitez/ACG-BOF",
       "source_file": "acg.x64.o",
       "source_format": "directory_structure",
-      "repository_stars": 6,
+      "repository_stars": 5,
       "repository_last_updated": "2022-05-12"
     },
     {
@@ -16093,7 +16084,7 @@
       "repository": "https://github.com/Nomad0x7/sekken-enum",
       "source_file": "sekken-enum.cna",
       "source_format": "cna",
-      "repository_stars": 181,
+      "repository_stars": 182,
       "repository_last_updated": "2026-09-01"
     },
     {
@@ -16157,7 +16148,7 @@
       "source_file": "hello.c",
       "source_format": "directory_structure",
       "repository_stars": 103,
-      "repository_last_updated": "2026-11-14"
+      "repository_last_updated": "2026-12-07"
     },
     {
       "name": "avenum",
@@ -16166,7 +16157,7 @@
       "source_file": "avenum.c",
       "source_format": "directory_structure",
       "repository_stars": 103,
-      "repository_last_updated": "2026-11-14"
+      "repository_last_updated": "2026-12-07"
     },
     {
       "name": "bofloader",
@@ -16174,7 +16165,7 @@
       "repository": "https://github.com/CodeXTF2/Cobaltstrike_BOFLoader",
       "source_file": "bofloader.c",
       "source_format": "directory_structure",
-      "repository_stars": 74,
+      "repository_stars": 75,
       "repository_last_updated": "2026-10-05"
     },
     {
@@ -16750,7 +16741,7 @@
       "repository": "https://github.com/ChoiSG/SilentChrome-BOF",
       "source_file": "silentchrome.cna",
       "source_format": "cna",
-      "repository_stars": 31,
+      "repository_stars": 32,
       "repository_last_updated": "2026-04-03"
     },
     {
@@ -16786,7 +16777,7 @@
       "repository": "https://github.com/incursi0n/GodPotatoBOF",
       "source_file": "godpotato.cna",
       "source_format": "cna",
-      "repository_stars": 289,
+      "repository_stars": 290,
       "repository_last_updated": "2026-04-16"
     },
     {
@@ -16795,7 +16786,7 @@
       "repository": "https://github.com/incursi0n/BlueSAM",
       "source_file": "bluesam.cna",
       "source_format": "cna",
-      "repository_stars": 168,
+      "repository_stars": 169,
       "repository_last_updated": "2026-04-15"
     },
     {
@@ -16804,7 +16795,7 @@
       "repository": "https://github.com/incursi0n/BlueSAM",
       "source_file": "bluesam.cna",
       "source_format": "cna",
-      "repository_stars": 168,
+      "repository_stars": 169,
       "repository_last_updated": "2026-04-15"
     },
     {
@@ -16957,7 +16948,7 @@
       "repository": "https://github.com/KingOfTheNOPs/CDP-Enable-BOF",
       "source_file": "cdp_enable_bof.cna",
       "source_format": "cna",
-      "repository_stars": 138,
+      "repository_stars": 140,
       "repository_last_updated": "2026-12-03"
     },
     {
@@ -17011,7 +17002,7 @@
       "repository": "https://github.com/AlexLinov/Edge-Dumper",
       "source_file": "edgedump.c",
       "source_format": "directory_structure",
-      "repository_stars": 54,
+      "repository_stars": 55,
       "repository_last_updated": "2026-05-05"
     },
     {
@@ -17254,7 +17245,7 @@
       "repository": "https://github.com/Hackcraft-Labs/CabinetBOF",
       "source_file": "CabinetBOF.cna",
       "source_format": "cna",
-      "repository_stars": 4,
+      "repository_stars": 3,
       "repository_last_updated": "2026-10-15"
     },
     {
@@ -17669,7 +17660,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-remote",
@@ -17678,7 +17669,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-import",
@@ -17687,7 +17678,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-script",
@@ -17696,7 +17687,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-clear",
@@ -17705,7 +17696,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-timeout",
@@ -17714,7 +17705,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "bofnet_loadstracciatella",
@@ -17723,7 +17714,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "bofnet_stracciatella",
@@ -17732,7 +17723,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "bofnet_executestracciatella",
@@ -17741,7 +17732,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "bofnet_stracciatella_script",
@@ -17750,7 +17741,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 420,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "CoffLoader",
@@ -17804,7 +17795,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-remote",
@@ -17813,7 +17804,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-import",
@@ -17822,7 +17813,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-script",
@@ -17831,7 +17822,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-clear",
@@ -17840,7 +17831,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "stracciatella-timeout",
@@ -17849,7 +17840,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "bofnet_loadstracciatella",
@@ -17858,7 +17849,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "bofnet_stracciatella",
@@ -17867,7 +17858,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "bofnet_executestracciatella",
@@ -17876,7 +17867,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "bofnet_stracciatella_script",
@@ -17885,7 +17876,7 @@
       "source_file": "stracciatella.cna",
       "source_format": "cna",
       "repository_stars": 4,
-      "repository_last_updated": "2026-12-04"
+      "repository_last_updated": "2026-12-11"
     },
     {
       "name": "helpx",
@@ -17903,7 +17894,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconDataInt(datap *p)",
@@ -17912,7 +17903,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconDataShort(datap *p)",
@@ -17921,7 +17912,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconDataLength(datap *p)",
@@ -17930,7 +17921,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconDataExtract(datap p, int sz)",
@@ -17939,7 +17930,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconOutput(int type, char *data, int len)",
@@ -17948,7 +17939,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconPrintf(int type, char *fmt, ...)",
@@ -17957,7 +17948,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconFormatAlloc(formatp *f, int maxsz)",
@@ -17966,7 +17957,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconFormatReset/Append/Printf/ToString/Free/Int",
@@ -17975,7 +17966,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconIsAdmin()",
@@ -17984,7 +17975,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "BeaconGetStopJobEvent()",
@@ -17993,7 +17984,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "AxSetGlobal(key, ptr)",
@@ -18002,7 +17993,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "AxGetGlobal(key)",
@@ -18011,7 +18002,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "[args...]",
@@ -18020,7 +18011,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "jobs",
@@ -18029,7 +18020,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "kill",
@@ -18038,7 +18029,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "help",
@@ -18047,7 +18038,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "exit",
@@ -18056,7 +18047,7 @@
       "source_file": "README.md",
       "source_format": "readme_table",
       "repository_stars": 6,
-      "repository_last_updated": "2026-10-18"
+      "repository_last_updated": "2026-12-12"
     },
     {
       "name": "static_syscalls",
