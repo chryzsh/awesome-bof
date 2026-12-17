@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "total_bofs": 2026,
-    "total_repos": 509,
-    "repos_parsed": 480,
+    "total_bofs": 2323,
+    "total_repos": 524,
+    "repos_parsed": 495,
     "format_stats": {
       "cna": 326,
-      "directory_structure": 509,
+      "directory_structure": 524,
       "readme_table": 41,
       "havoc_py": 36,
       "stage1_py": 16,
@@ -18246,6 +18246,2679 @@
       "source_format": "directory_structure",
       "repository_stars": 62,
       "repository_last_updated": "2026-04-26"
+    },
+    {
+      "name": "src/persistence-schedtask",
+      "description": "src/persistence-schedtask",
+      "repository": "https://github.com/zachmarmolejo/BOFs",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-12-05"
+    },
+    {
+      "name": "src/cdp-enable",
+      "description": "src/cdp-enable",
+      "repository": "https://github.com/zachmarmolejo/BOFs",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-12-05"
+    },
+    {
+      "name": "bof-whoami",
+      "description": "User, SID, elevation, groups, token privileges",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-env",
+      "description": "Process environment block",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ipconfig",
+      "description": "IPv4 adapters, gateways, DNS servers",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-arp",
+      "description": "IPv4 ARP table",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netstat",
+      "description": "TCP/UDP endpoints and states",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netconn",
+      "description": "TCP/UDP endpoints with owning PID and process",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-routeprint",
+      "description": "IPv4 routing table",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-uptime",
+      "description": "Current/boot UTC time and uptime",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-listpipes",
+      "description": "Named pipes",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-drives / bof-enumdrives",
+      "description": "Drive letters, types, total/free MB",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-locale",
+      "description": "System/user locale and codepages",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-resources",
+      "description": "Memory, CPU, disk C:",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-windowlist",
+      "description": "Visible top-level windows + PID",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-listmods / bof-enumlib",
+      "description": "Modules in a process (0 = current)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sessions",
+      "description": "WTS/RDP sessions, users and clients",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dir",
+      "description": "Directory listing, optional recursive",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-proclist",
+      "description": "PID, PPID, threads, full image path",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-tasklist",
+      "description": "PID, PPID, image and full command line",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-services",
+      "description": "Win32 services, state and PID",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-drivers",
+      "description": "Kernel drivers registered with SCM",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-driversigs",
+      "description": "Driver files with Authenticode status and signer",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wmi_query",
+      "description": "Read-only WQL query against ROOT\\CIMV2",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-msi-search",
+      "description": "Installed MSI products, versions and paths",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-installedapps",
+      "description": "Installed applications from the 64/32-bit Uninstall keys (no WMI)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-useridletime",
+      "description": "Seconds since last keyboard/mouse input",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sessioninfo",
+      "description": "LSA logon session, type, SID, LUID",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-regqueryrec",
+      "description": "Recursive registry dump",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-auditpol",
+      "description": "Advanced audit policy subcategories",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-findmodule",
+      "description": "Processes with a module loaded",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-findobjects",
+      "description": "Find named mutants/events/semaphores or loaded modules across processes",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-filterdrivers",
+      "description": "Filesystem minifilters (Sysmon, AV); registry fallback when FilterFindFirst is denied",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-scenum",
+      "description": "One service in detail, or all services",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-regsession",
+      "description": "Loaded user hives from HKEY_USERS",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-edrrecon",
+      "description": "Known EDR/AV service + driver names",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-enumsysmon",
+      "description": "Sysmon service, driver and config path",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-whereami",
+      "description": "PID/PPID, session, user, integrity, CWD",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-enumrwx",
+      "description": "RWX memory regions in a process",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-shadowstack-check",
+      "description": "CET user-mode shadow-stack mitigation state for this process",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-vulndrivers",
+      "description": "Drivers matching known BYOVD names",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-enumdotnet",
+      "description": "Processes with the CLR loaded",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-safeharbor",
+      "description": "Candidate low-noise injection targets",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-cacls",
+      "description": "Owner, DACL principals and access masks",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-geolocation",
+      "description": "Region/country/timezone via GeoID (offline)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-evtxsearch",
+      "description": "XPath event log query, renders XML; last argument skips newest matches for paging",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-finduserhooks",
+      "description": "Hook heuristics on export prologues",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-detecthooks",
+      "description": "Compare live exports with the on-disk image; resolve branch targets outside the module",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-enumhandles / bof-EnumHandles",
+      "description": "Handle count per process",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-processhandles / bof-ProcessListHandles",
+      "description": "Handle value, type index and access",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-killprocess",
+      "description": "Terminate a process",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-vssenum",
+      "description": "Shadow copies (providers for providers)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wfpenum",
+      "description": "WFP filters and sublayers; last two arguments page the listing",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-screenspy",
+      "description": "Repeated desktop captures to numbered BMPs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-keylogger",
+      "description": "Duration-limited low-level keyboard hook, flushed on return",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-browserhist",
+      "description": "Recent Chrome/Edge history from a copied SQLite DB",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-consolehist",
+      "description": "PowerShell PSReadLine history for every profile plus Win+R RunMRU",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-findcreds",
+      "description": "passwd)\\\\s*[:=]\"`",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-installedpatches",
+      "description": "Installed hotfixes from HotFix, CBS and Uninstall keys (registry only)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-namedpipeserver",
+      "description": "Pipe DACLs as SDDL; flags Everyone/Anonymous/Authenticated Users write ACEs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-envvarhunt",
+      "description": "Credential-ish environment variables in every PEB; values redacted unless reveal=1",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-heapwalk",
+      "description": "Walk a process heap and print ASCII/UTF-16 strings (0 = current process)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-heapsniff",
+      "description": "Glob scan of heap strings; default pattern set when empty",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-threadlist",
+      "description": "Threads with start address, state, TEB and owning module (0 = current)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-vamap",
+      "description": "Virtual-address map; filter all, rwx, image, mapped or private",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-stacktrace",
+      "description": "dbghelp stack walk for a remote thread",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-pebdump / bof-pebwalk",
+      "description": "Alias of bof-pebwalk; image/cmdline/env/modules/flags",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-lsaplugins",
+      "description": "LSA authentication and notification packages plus lsass modules",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-secpackages",
+      "description": "SSPI security packages and capability flags",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-cbtables",
+      "description": "User-mode hook surface: WNDPROC owner modules, AppInit_DLLs, hook-like modules",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sysinfodump",
+      "description": "Low-level NtQuerySystemInformation sweep (processes, handles, modules)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-objectdir",
+      "description": "Walk the NT object-manager namespace",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-kernelobjects",
+      "description": "Count kernel objects by type",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-minifilterenum",
+      "description": "Minifilters, altitudes and attached volumes",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-callbackenum",
+      "description": "\\Callback object-manager entries plus callback-relevant drivers",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-etwenum",
+      "description": "ETW sessions, providers and enabled keywords",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wdstatus",
+      "description": "Defender service/protection/ASR/signature/exclusion status",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-amsilist",
+      "description": "AMSI providers and AV/AMSI modules in this process",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ppllist",
+      "description": "Protected-process levels (type, audit, signer); empty = protected only",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-shimdb",
+      "description": "Shim databases, custom shims and per-app layers",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-bamdump",
+      "description": "BAM/DAM per-user execution history",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-amcachehunt",
+      "description": "Amcache entries, hashes and timestamps; optional offline hive",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-prefetchlist",
+      "description": "Prefetch run counts, last-run times and loaded files (MAM decompression)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-syscachehive",
+      "description": "ShimCache/AppCompatCache from the live or an offline SYSTEM hive",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-tokenlist",
+      "description": "Unique user/integrity/session/logon-session combinations and PIDs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ai-surface",
+      "description": "Installed AI/Copilot tooling and key-store locations; env vars reported set/not-set only",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-asr-status",
+      "description": "Defender ASR rules: local/policy/effective state and source (configured = set only)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wevt-logon-enum",
+      "description": "Recent 4624/4625/4672 Security events, newest first",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-session-view",
+      "description": "WTS sessions with client/protocol/times matched to LSA logon LUIDs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-com-probe",
+      "description": "COM registration, server path, threading model and live activation",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-window-handles-enum",
+      "description": "Top-level/child HWNDs, owner, class, title and clipboard owner",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wallpaper-enum",
+      "description": "Per-monitor wallpaper through IDesktopWallpaper plus registry fallback",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-portscan / bof-portscanbof",
+      "description": "Non-blocking TCP connect scan (500 ms)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-nslookup",
+      "description": "A/AAAA/CNAME/MX/NS/PTR/TXT/SRV/SOA/ANY",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netshares",
+      "description": "SMB shares via NetShareEnum",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netview",
+      "description": "Domain computer list; LDAP fallback when the Browser service is absent",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netuse / bof-netuse_add",
+      "description": "Map a remote share",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netuse-list",
+      "description": "List mapped network resources",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-nettime",
+      "description": "Remote clock, timezone and uptime",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netloggedon",
+      "description": "Users logged on locally/remotely",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netsession / bof-netsession2",
+      "description": "SMB sessions on a machine",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-listdns",
+      "description": "DNS client resolver cache",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-probe",
+      "description": "Single TCP port check",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-smbinfo",
+      "description": "Workstation/domain/OS info",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-enumwebclient",
+      "description": "WebClient (WebDAV) service state",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-nbtscan",
+      "description": "NetBIOS node status names and services",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-icmpscan",
+      "description": "ICMP echo sweep of an IP, CIDR or range (max 1024 hosts)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-rpcmap",
+      "description": "Endpoint mapper dump via RpcMgmtEpEltInqBegin/Next",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dfscoerce",
+      "description": "MS-DFSNM NetrDfsRemoveStdRoot coercion over \\pipe\\netdfs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-porthunt",
+      "description": "Multi-target TCP sweep from a file",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wpadcheck",
+      "description": "Proxy/WPAD configuration and URL resolution",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dnscache",
+      "description": "DNS client cache count and resolver policy",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-iptables",
+      "description": "WFP filters with IP/port conditions and callouts (all, block, inbound, outbound)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wifiprofiles",
+      "description": "Remembered wireless profiles and authentication type",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-arpspoofcheck",
+      "description": "ARP cache/gateway poisoning indicators (duplicate MACs, gateway changes)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-smbexec",
+      "description": "Temporary SCM service with output to a remote file",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wmiexec",
+      "description": "Win32_Process::Create over DCOM/WMI",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dcomexec",
+      "description": "Shell.Application DCOM execution",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-scshell",
+      "description": "Reconfigure an existing service, then restore it",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-winrm-exec",
+      "description": "Native WS-Man over WinHTTP (Create/Command/Receive/Delete)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-smbexecas",
+      "description": "Run locally as the supplied user, or authenticate to a remote SCM with those creds",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wmiexecas",
+      "description": "Local run-as, or remote WMI execution as the supplied account",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dcomexecas",
+      "description": "Local run-as, or remote DCOM ShellExecute as the supplied account",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-scshellas",
+      "description": "Reconfigure a remote service as the supplied account",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-winrm-execas",
+      "description": "WS-Man execution with explicit credentials",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-rdphijack",
+      "description": "List WTS sessions and hijack target session 2 into your session 1 (SYSTEM)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netuser",
+      "description": "USER_INFO_3 details",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netlocalgroups / bof-netlocalgrouplist",
+      "description": "Local groups",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netlocalgroupmembers / bof-netlocalgrouplistmembers",
+      "description": "Local group members",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-domaingroups / bof-netgrouplist",
+      "description": "Domain global groups",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netgroupmembers / bof-netgrouplistmembers / bof-netgrouplistmembers2",
+      "description": "Domain group members",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-passwordpolicy / bof-get_password_policy",
+      "description": "Password and lockout policy",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-domaininfo",
+      "description": "Join status, FQDN, DC",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ldapsearch",
+      "description": "Generic LDAP search",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-kerberoast",
+      "description": "SPN and AS-REP roastable accounts with password age",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-addmachineaccount",
+      "description": "Add a computer object over LDAP",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-lapsdump",
+      "description": "Read ms-Mcs-AdmPwd from AD",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-adcs_enum",
+      "description": "Local CAs, templates, enrollment services, ESC1 hints",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-adcs_enum_com / bof-adcs_enum_com2",
+      "description": "Aliases of bof-adcs_enum",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ldapsecuritycheck",
+      "description": "LDAP signing and channel-binding verdict",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-spnroast",
+      "description": "Request service tickets with SSPI and emit hashcat lines",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-asreproast",
+      "description": "Find DONT_REQ_PREAUTH accounts over LDAP",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-gpocheck",
+      "description": "GPO links plus GPP cpassword decryption from SYSVOL",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-trustdump",
+      "description": "Domain trusts, direction, type, attributes and SID",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dacledit",
+      "description": "Edit an object DACL: dcsync, genericall, writeowner, remove",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-shadowcred",
+      "description": "Generate/write/remove msDS-KeyCredentialLink shadow credentials",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-rbcd",
+      "description": "Set/clear resource-based constrained delegation",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-delegationcheck",
+      "description": "Enumerate unconstrained, constrained, protocol-transition and RBCD objects",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dnsdump",
+      "description": "Dump AD-integrated DNS zones over LDAP (A/AAAA/CNAME/MX/TXT/SRV/SOA)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-groupmanagedpw",
+      "description": "Read gMSA msDS-ManagedPassword and derive the NTLM hash",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dclist",
+      "description": "Domain controllers and trusted-domain DCs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-oumap",
+      "description": "OU tree with GPO links and inheritance state",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-aclsweep",
+      "description": "AD objects where a principal has dangerous rights",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-msadmcs",
+      "description": "msDFSR/msSFU30 attributes (DFSR and SFU config)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-serviceprincipalmap",
+      "description": "SPNs mapped to accounts, hosts and password ages",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-domainpolicycheck",
+      "description": "Default Domain/DC GptTmpl.inf from SYSVOL",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sidhist",
+      "description": "sIDHistory audit with foreign/high-value RID flags",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-adminsdcheck",
+      "description": "adminCount=1 DACLs compared with AdminSDHolder",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ldapsearch-bofhound",
+      "description": "LDAP search with BOFHound records (--- separators, GUID/SID strings, base64 binary, Retrieved N results); password/key attributes are omitted",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-credman",
+      "description": "Windows Credential Manager entries",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wifi / bof-dumpwifi / bof-wifipasswords",
+      "description": "Wireless profiles and plaintext keys",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-autologon",
+      "description": "Winlogon DefaultPassword etc.",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-procdump",
+      "description": "MiniDumpWriteDump (full memory)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-regsave",
+      "description": "Save a hive with SeBackupPrivilege",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sam-ntload",
+      "description": "Mount an offline hive with NtLoadKey, dump it, then unload",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dpapissystem",
+      "description": "Read the DPAPI_SYSTEM LSA secret",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-certdump",
+      "description": "Certificates + SHA1 thumbprints",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-clipboard",
+      "description": "Current clipboard text",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-clipboard-monitor",
+      "description": "Poll for new clipboard text over a bounded window",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-notethief",
+      "description": "Text from open Notepad windows",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-klist",
+      "description": "Cached Kerberos tickets",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-kerbhash",
+      "description": "RC4 + AES128/192/256 keys",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-vaultdump",
+      "description": "Enumerate Windows Vault containers and item metadata",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dpapiblobdec",
+      "description": "Decrypt a hex DPAPI blob in the current user context",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-chromecreds",
+      "description": "Chrome/Edge saved logins (legacy DPAPI; modern AES-GCM reported encrypted)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-recentfiles",
+      "description": "Recent .lnk targets, CFB jump-list streams and DestList paths",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sshagentkeys",
+      "description": "Public identities and fingerprints from the OpenSSH agent",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-lsasecrets",
+      "description": "Enumerate LSA secret slots with SeBackupPrivilege",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dpapimasterkey",
+      "description": "Decrypt a user DPAPI masterkey (PBKDF2 + AES-CBC + HMAC)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-vaultdump-full",
+      "description": "Vault items including pAuthenticatorElement secrets",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-chromecreds-abe",
+      "description": "Chrome/Edge logins: v10/v11 DPAPI and v20 app-bound keys",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-tgtdeleg",
+      "description": "Request delegation and submit the extracted krbtgt ticket; export=1 prints base64",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ptt",
+      "description": "Submit a KRB-CRED or AP-REQ (base64, hex or file); 0 = current logon session",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dpapi-chrome-v20",
+      "description": "Unwrap the APPB key through IElevator::DecryptData, then decrypt v20 AES-GCM logins",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-credphish",
+      "description": "Native credential dialog; requires the user's interactive desktop",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-tokenvault",
+      "description": "Persistent token store across BOF calls (store/list/use/exec/drop/clear)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wam-accounts",
+      "description": "Microsoft Web Account Manager accounts for the current user; no tokens requested",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-certstore-loot",
+      "description": "Certificates with private keys: provider, container and exportability only; no key export",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-tokenpriv / bof-get_priv",
+      "description": "List privileges or enable one",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-uacstatus",
+      "description": "UAC registry settings",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-privkit",
+      "description": "Token, UAC, autologon and writable unquoted-service-path triage",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-unhook",
+      "description": "Restore ntdll executable sections from disk",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-etwpatch",
+      "description": "Patch ntdll!EtwEventWrite",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-amsipatch",
+      "description": "Patch amsi!AmsiScanBuffer",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-hidefile",
+      "description": "Hidden + system attributes",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-cleareventlog",
+      "description": "Clear Application/System/Security",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-add-exclusion",
+      "description": "Defender path exclusion (admin)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wdtoggle",
+      "description": "Toggle Defender real-time monitoring via MSFT_MpPreference::Set",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-enumexclusions",
+      "description": "List all Defender exclusions",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-delexclusion",
+      "description": "Remove an exclusion",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-enableefs",
+      "description": "Start the EFS service",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-blindeventlog",
+      "description": "Suspend/resume EventLog threads",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-dllhijack",
+      "description": "Unquoted service paths and writable service/AppInit dirs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-maketoken",
+      "description": "LogonUser + ImpersonateLoggedOnUser",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-stealtoken",
+      "description": "Duplicate and impersonate another process token",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-reverttoken",
+      "description": "Drop thread impersonation",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-listimpersonation",
+      "description": "Thread impersonation vs. process primary token",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-getsystem-svc",
+      "description": "Pipe server with optional SpoolSS self-coercion",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-elevate-trusted",
+      "description": "Launch a process with the TrustedInstaller service token",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ppidspoof",
+      "description": "Spawn with PROC_THREAD_ATTRIBUTE_PARENT_PROCESS",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-parentless",
+      "description": "Spawn with a disposable parent, then orphan the payload",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-blockdlls",
+      "description": "Child loads only Microsoft-signed DLLs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-acldeny",
+      "description": "Deny read/execute ACE on a file or registry key",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-timestomp",
+      "description": "Overwrite user-visible timestamps (copy  supported)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-schtaskshide",
+      "description": "Deny Users read on a task; restore to undo",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-threadhide",
+      "description": "NtSetInformationThread(ThreadHideFromDebugger)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-uacbypass",
+      "description": "HKCU ms-settings auto-elevation (fodhelper/computerdefaults)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-printspoofer",
+      "description": "SpoolSS coercion + named-pipe SYSTEM impersonation",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-patchwow64",
+      "description": "Restore wow64cpu.dll executable sections from the on-disk image",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-handlestrip",
+      "description": "Close foreign PROCESS_VM_READ handles into this process",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-aclprotect",
+      "description": "Set a SYSTEM-only process DACL (restore for NULL DACL)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-serviceperms",
+      "description": "Writable service binary/dir and SERVICE_CHANGE_CONFIG rights",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-unquotedpaths",
+      "description": "Per-gap writable directory check for unquoted service paths",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-tokenimpersonate",
+      "description": "Impersonate a process token and optionally start a child (primary=1)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-namedpipeimpersonate",
+      "description": "Wait for a pipe client, impersonate it and report its identity",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-pplkill",
+      "description": "Report protection and terminate when allowed; PPL targets are refused, no BYOVD",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-patchntdll",
+      "description": "Restore hooked syscall stubs from the on-disk ntdll",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-evtxpatch",
+      "description": "Detection by default; guided single-byte ret patch in wevtsvc.dll",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-stomp-pe",
+      "description": "Zero a loaded module's DOS/PE header to defeat header-walking scanners",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-regquery",
+      "description": "Enumerate or query a value",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-regset",
+      "description": "Create/set REG_SZ",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-regdelete",
+      "description": "Delete value, or empty key",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-runkey",
+      "description": "HKCU\\...\\Run persistence",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-svc-create",
+      "description": "Create + start service",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-svc-delete",
+      "description": "Delete service",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sc-config",
+      "description": "Change a service start type",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sc-start",
+      "description": "Start a service",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-sc-stop",
+      "description": "Stop a service",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-schtasksenum",
+      "description": "Tasks in all folders, hidden included",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-schtasksquery",
+      "description": "Task state and full XML",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-schtaskscreate / bof-AddTaskScheduler",
+      "description": "Logon-triggered task via XML",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-schtasksdelete / bof-DelTaskScheduler",
+      "description": "Delete a task",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-schtasksrun",
+      "description": "Start a task on demand",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-comhunter",
+      "description": "Find hijackable CLSIDs; add, remove, treatas",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-trustme",
+      "description": "Trust-provider register/unregister (admin, noisy)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-addlocalcert",
+      "description": "Create self-signed cert in MY",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-addfirewallrule",
+      "description": "Add/remove/list firewall rules",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-lnkgenerator",
+      "description": "Create a .lnk shortcut",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-startup-lnk",
+      "description": "Write a startup-folder shortcut for logon persistence",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-startwebclient",
+      "description": "Start the WebClient (WebDAV) service",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-wmisubscription",
+      "description": "Permanent WMI filter/consumer/binding (remove supported)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ifeo",
+      "description": "Image File Execution Options debugger hijack (remove)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ghost-task",
+      "description": "Register a task, then deny Users read/execute",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-printmonitor",
+      "description": "Register a Spooler monitor DLL and restart Spooler",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-bitsjob",
+      "description": "BITS job with SetNotifyCmdLine; remove=1 cancels matching jobs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-netshpersistence",
+      "description": "Helper DLL under HKLM\\SOFTWARE\\Microsoft\\NetSh",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-appinit",
+      "description": "AppInit_DLLs plus LoadAppInit_DLLs=1, RequireSignedAppInit_DLLs=0",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-inject",
+      "description": "Read raw shellcode and remote-inject",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-hashfile / bof-md5 / bof-sha1 / bof-sha256",
+      "description": "MD5/SHA1/SHA256 via BCrypt",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-download",
+      "description": "Queue through Adaptix downloads",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-screenshot",
+      "description": "Desktop capture to 32-bit BMP",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-enumfiles",
+      "description": "Recursive name/content search",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-executesession",
+      "description": "Launch in another session via WTS token",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-injectapc",
+      "description": "Queue-user-APC shellcode injection",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-injectthread",
+      "description": "Remote injection through NtCreateThreadEx",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-earlybird",
+      "description": "APC injection into a suspended process before entry (executable path, not a PID)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-ghostwrite",
+      "description": "Section-backed injection without WriteProcessMemory",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-selfdelete",
+      "description": "Reboot/helper-based removal of the agent image",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-prefetchdel",
+      "description": "Delete matching Prefetch entries",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-clearmplog",
+      "description": "Clear Defender Operational/WHC event logs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-pebwalk",
+      "description": "PEB image, command line, environment names and module list (values with reveal=1)",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-pipeexec",
+      "description": "Impersonate a pipe client and run a command with its token",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "bof-syscallstub",
+      "description": "Resolve SSNs from clean ntdll and emit or install direct syscall stubs",
+      "repository": "https://github.com/sidharth-v-s/AdaptixBOFKit",
+      "source_file": "README.md",
+      "source_format": "readme_table",
+      "repository_stars": 7,
+      "repository_last_updated": "2026-12-06"
+    },
+    {
+      "name": "winrm_pth",
+      "description": "A standalone, C2-agnostic Beacon Object File (BOF) for executing commands over WinRM using NTLMv2 pass-the-hash authentication.",
+      "repository": "https://github.com/AlexLinov/WinRM-PtH-BOF",
+      "source_file": "winrm_pth.c",
+      "source_format": "directory_structure",
+      "repository_stars": 87,
+      "repository_last_updated": "2026-11-18"
+    },
+    {
+      "name": "keylog",
+      "description": "Windows keylogger for AdaptixC2, packaged as a Beacon Object File (BOF). Polls the keyboard through `GetAsyncKeyState.",
+      "repository": "https://github.com/no-samsepi0l/keylogger-BOF",
+      "source_file": "keylog.c",
+      "source_format": "directory_structure",
+      "repository_stars": 1,
+      "repository_last_updated": "2026-11-24"
+    },
+    {
+      "name": "lxdwnpiper__InjectSetConsole-BOF",
+      "description": "Sliver C2 BOF (Windows x64 COFF) port of InjectSetConsole.",
+      "repository": "https://github.com/lxdwnpiper/InjectSetConsole-BOF",
+      "source_file": "injectconsole.x64.o",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-11-16"
+    },
+    {
+      "name": "tasksuite",
+      "description": "",
+      "repository": "https://github.com/twseptian/task-bofs",
+      "source_file": "taskrestore.x64.o",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-12-09"
+    },
+    {
+      "name": "task-bofs",
+      "description": "The subset of the task-bofs suite that has been **executed and verified on live beacons** (Windows 10 workstation + Windows Server 2022), packaged for distribution. Full test results: [RELEASE-NOTES-v",
+      "repository": "https://github.com/twseptian/task-bofs",
+      "source_file": "taskenum.c",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-12-09"
+    },
+    {
+      "name": "getsystem",
+      "description": "",
+      "repository": "https://github.com/twseptian/task-bofs",
+      "source_file": "getsystem.x64.o",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-12-09"
+    },
+    {
+      "name": "arsenal",
+      "description": "> Port of memN0ps/armory-rs (Rust BOFs, CS COFF",
+      "repository": "https://github.com/twseptian/task-bofs",
+      "source_file": "asrstatus.x64.o",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-12-09"
+    },
+    {
+      "name": "taskenum",
+      "description": "",
+      "repository": "https://github.com/twseptian/task-bofs",
+      "source_file": "taskenum.x64.o",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-12-09"
+    },
+    {
+      "name": "privkit",
+      "description": "",
+      "repository": "https://github.com/twseptian/task-bofs",
+      "source_file": "UnquotedSVCPathCheck.x64.o",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-12-09"
+    },
+    {
+      "name": "entry",
+      "description": "An improved version of TrustedSec's classic sa-probe BOF.",
+      "repository": "https://github.com/delta-plus/probe-ng",
+      "source_file": "entry.c",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-11-24"
+    },
+    {
+      "name": "common",
+      "description": "",
+      "repository": "https://github.com/delta-plus/probe-ng",
+      "source_file": "stack.c",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-11-24"
+    },
+    {
+      "name": "csc_elevate",
+      "description": "Beacon Object File that exploits the Windows CSC (Client-Side Caching) driver for local privilege escalation. Elevates the beacon to SYSTEM via DKOM token steal, no child process spawned.",
+      "repository": "https://github.com/stillbigjosh/cve-2024-26229-bof",
+      "source_file": "csc_elevate.c",
+      "source_format": "directory_structure",
+      "repository_stars": 3,
+      "repository_last_updated": "2026-11-05"
+    },
+    {
+      "name": "coerce-ipp",
+      "description": "Coerce machine account auth via AssocIppDirected",
+      "repository": "https://github.com/sudonoodle/BOF-coerce-ipp",
+      "source_file": "coerce-ipp.cna",
+      "source_format": "cna",
+      "repository_stars": 118,
+      "repository_last_updated": "2026-11-04"
+    },
+    {
+      "name": "spooler_potato_bof",
+      "description": "A Beacon Object File that abuses `SeImpersonatePrivilege` + the MS-RPRN \"printer bug\" to spawn a process as SYSTEM.",
+      "repository": "https://github.com/lineeralgebra/spooler-potato-bof",
+      "source_file": "ms-rprn_c.c",
+      "source_format": "directory_structure",
+      "repository_stars": 4,
+      "repository_last_updated": "2026-11-03"
+    },
+    {
+      "name": "pebdrv",
+      "description": "A from-scratch C implementation of the jpillora/chisel client",
+      "repository": "https://github.com/ctrgrb/chisel-bof",
+      "source_file": "pebdrv.c",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-11-20"
+    },
+    {
+      "name": "chisel",
+      "description": "A from-scratch C implementation of the jpillora/chisel client",
+      "repository": "https://github.com/ctrgrb/chisel-bof",
+      "source_file": "mbedfmt.c",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-11-20"
+    },
+    {
+      "name": "pgrep",
+      "description": "Search running processes by name or PID, locally or on a remote host.",
+      "repository": "https://github.com/SECFORCE/pgrep-bof",
+      "source_file": "pgrep.cna",
+      "source_format": "cna",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-11-26"
+    },
+    {
+      "name": "iisniper",
+      "description": "CVE-2026-142748 IIS pre-auth RCE via ASP.NET cookieless session path traversal (T1190)",
+      "repository": "https://github.com/benpturner/IISniperBOF",
+      "source_file": "iisniper.cna",
+      "source_format": "cna",
+      "repository_stars": 56,
+      "repository_last_updated": "2026-12-10"
+    },
+    {
+      "name": "dumpguard",
+      "description": "Extract the NTLMv1 hash of the user the beacon runs as, via Remote Credential Guard",
+      "repository": "https://github.com/rtj-dev/dumpguard-bof",
+      "source_file": "dumpguard.cna",
+      "source_format": "cna",
+      "repository_stars": 5,
+      "repository_last_updated": "2026-12-10"
+    },
+    {
+      "name": "dumpguard-triage",
+      "description": "List logon sessions and Kerberos ticket caches (no extraction)",
+      "repository": "https://github.com/rtj-dev/dumpguard-bof",
+      "source_file": "dumpguard.cna",
+      "source_format": "cna",
+      "repository_stars": 5,
+      "repository_last_updated": "2026-12-10"
+    },
+    {
+      "name": "dumpguard-addcomputer",
+      "description": "Create a machine account via LDAPS using the beacon",
+      "repository": "https://github.com/rtj-dev/dumpguard-bof",
+      "source_file": "dumpguard.cna",
+      "source_format": "cna",
+      "repository_stars": 5,
+      "repository_last_updated": "2026-12-10"
+    },
+    {
+      "name": "dumpguard-removecomputer",
+      "description": "Delete a machine account via LDAPS using the beacon",
+      "repository": "https://github.com/rtj-dev/dumpguard-bof",
+      "source_file": "dumpguard.cna",
+      "source_format": "cna",
+      "repository_stars": 5,
+      "repository_last_updated": "2026-12-10"
+    },
+    {
+      "name": "test",
+      "description": "",
+      "repository": "https://github.com/r0nd-0/coffloader",
+      "source_file": "mingw_bare_data.c",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-11-20"
+    },
+    {
+      "name": "coffloader",
+      "description": "A Windows x64 harness for developing, inspecting, executing, and testing",
+      "repository": "https://github.com/r0nd-0/coffloader",
+      "source_file": "json_output.c",
+      "source_format": "directory_structure",
+      "repository_stars": 0,
+      "repository_last_updated": "2026-11-20"
     }
   ]
 }
