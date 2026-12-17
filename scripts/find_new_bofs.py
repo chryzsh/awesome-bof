@@ -26,6 +26,12 @@ _CODE_SEARCH_MIN_INTERVAL_SEC = 7
 _last_code_search_request_ts = 0.0
 _SEARCH_REQUEST_RETRIES = 3
 _SEARCH_RETRY_BACKOFF_SEC = 1
+# The 7s spacing is not enough on Actions: GITHUB_TOKEN often gets a 403/429
+# on the first code-search request with a reset about 60s out. Wait for the
+# reset and retry the same page instead of giving up on the query.
+_CODE_SEARCH_RATE_LIMIT_RETRIES = 2
+_CODE_SEARCH_DEFAULT_WAIT_SEC = 60
+_CODE_SEARCH_MAX_WAIT_SEC = 120
 
 sys.path.insert(0, str(Path(__file__).parent))
 from sanitize import sanitize_description
@@ -156,6 +162,23 @@ def _throttle_code_search() -> None:
     _last_code_search_request_ts = time.monotonic()
 
 
+def _code_search_wait_seconds(headers) -> int:
+    """Seconds to wait before retrying a rate-limited code-search request."""
+    wait = None
+    retry_after = headers.get("Retry-After")
+    reset = headers.get("X-RateLimit-Reset")
+    try:
+        if retry_after:
+            wait = int(retry_after)
+        elif reset:
+            wait = int(reset) - int(time.time()) + 1
+    except ValueError:
+        wait = None
+    if wait is None:
+        wait = _CODE_SEARCH_DEFAULT_WAIT_SEC
+    return min(max(wait, 1), _CODE_SEARCH_MAX_WAIT_SEC)
+
+
 def _paginate_code_search(query: str, headers: dict) -> tuple[list[dict], bool]:
     """Run paginated GitHub code search.
 
@@ -166,6 +189,7 @@ def _paginate_code_search(query: str, headers: dict) -> tuple[list[dict], bool]:
     all_items = []
     page = 1
     rate_limited = False
+    retries_left = _CODE_SEARCH_RATE_LIMIT_RETRIES
 
     while True:
         params = {
@@ -195,14 +219,17 @@ def _paginate_code_search(query: str, headers: dict) -> tuple[list[dict], bool]:
             break
 
         if response.status_code in (403, 429):
+            wait = _code_search_wait_seconds(response.headers)
+            if retries_left > 0:
+                retries_left -= 1
+                print(
+                    f"  code search hit HTTP {response.status_code} on page {page} of '{query}'; "
+                    f"waiting {wait}s for the rate limit to reset",
+                    file=sys.stderr,
+                )
+                time.sleep(wait)
+                continue
             rate_limited = True
-            reset = response.headers.get("X-RateLimit-Reset")
-            wait = 0
-            if reset:
-                try:
-                    wait = max(0, int(reset) - int(time.time())) + 1
-                except ValueError:
-                    pass
             print(
                 f"  code search hit HTTP {response.status_code} on page {page} of '{query}' "
                 f"(rate-limit reset in {wait}s; result is partial)",
